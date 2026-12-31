@@ -15,3 +15,28 @@
 [epub|type~="z3998:song"] p > span + br{
 	display: none;
 }
+
+#dedication h2 + p{
+	font-variant: small-caps;
+}
+
+#dedication footer{
+	margin-top: 1em;
+	text-align: right;
+}
+
+#dedication footer p:first-child{
+	margin-right: 3em;
+}
+
+#dedication footer p:nth-child(2){
+	font-variant: small-caps;
+	margin-right: 1em;
+}
+
+#dedication footer p:last-child{
+	font-variant: small-caps;
+	margin-top: 1em;
+	text-align: initial;
+	text-indent: 1em;
+}
