@@ -44,6 +44,9 @@
 		<meta property="term" refines="#subject-4">sh2008110305</meta>
 		<meta property="schema:genre">Adventure</meta>
 		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">Allan Quatermain</meta>
+		<meta property="collection-type" refines="#collection-1">series</meta>
+		<meta property="group-position" refines="#collection-1">4</meta>
 		<meta property="schema:abstract">A young hunter seeks love and a settled life in the African wilderness, but harsh country and another’s fierce jealousy threaten his hopes.</meta>
 		<dc:description>
 			&lt;p&gt;Allan Quatermain looks back on his boyhood in England, his move to Africa with his father, and the experiences that shaped him as a hunter. He journeys into the little-known interior, accompanied by Indaba-zimbi, an African companion known for his mysterious powers. The travels lead Quatermain to a remote settlement and to Stella. Combining adventure, romance and elements of the uncanny, the story offers a personal view of a character best known from &lt;i&gt;King Solomon’s Mines&lt;/i&gt;.&lt;/p&gt;
